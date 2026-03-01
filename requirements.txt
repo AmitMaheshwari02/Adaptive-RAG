@@ -1,0 +1,10 @@
+langchain==1.2.10
+langchain-groq==1.1.2
+langchain-community==0.4.1
+langchain-huggingface==1.2.0
+langchain-qdrant==1.1.0
+langgraph==1.0.8
+qdrant-client==1.16.2
+sentence-transformers==5.2.2
+python-dotenv==1.2.1
+rich==14.3.2
